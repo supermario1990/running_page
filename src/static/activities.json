@@ -7886,5 +7886,21 @@
 "elevation_gain": 59.0,
 "source": "Garmin Connect",
 "streak": 1
+},
+{
+"run_id": 1798753771000,
+"name": "\u6df1\u5733\u5e02 \u8dd1\u6b65",
+"distance": 20270.0,
+"moving_time": "2:06:55.272000",
+"type": "Run",
+"start_date": "2026-12-31 21:49:31",
+"start_date_local": "2027-01-01 05:49:31",
+"location_country": "\u7ea2\u5cad\u5b9e\u9a8c\u5c0f\u5b66\uff08\u5b89\u6258\u5c71\u6821\u533a\uff09, 22, \u4fa8\u9999\u56db\u9053, \u9999\u5b89\u793e\u533a, \u9999\u871c\u6e56\u8857\u9053, \u798f\u7530\u533a, \u6df1\u5733\u5e02, \u5e7f\u4e1c\u7701, 518040, \u4e2d\u56fd",
+"summary_polyline": "upshCetxvTeAE^tA]dErE[VtBI`GvWwArC`FRjEhBdHrDa@rC`Lh@T~VuAtaA{I|@m@LmAwCwIrCqBjPiHv@Cf@`@|KtXyEnTpE`R|CrCt@hBCnBmAxEdAlYhFhOl@xEAjBu@fEsDtFe@`CB~[^vAhBhCPvAOpAcC~E?~Q`@vGdClN}AxAGxA`ArBuDrIaAdFS`GbCdCJfCiAvCqCvAaeAyByEy@_`@kReDgAiVyAyZmFwFJoE`AkJnEsDrCaCLcAbB_KDkC[_ZWc@{BH{CbBuNxAuGr@^L|@n@j@bPYjB_A|@HDa@hBsA]cI{DgF`BqBVgA}AyLScFf@mSpEiVb@[bBFDlDb@r@t@DfAaAlDaH`E}DrH{J|GqN~@WG{A|CcHf[i`@`AyBvA}QQ_EuGqUa@qEuCcFWkG",
+"average_heartrate": 153.0,
+"average_speed": 2.658479197760949,
+"elevation_gain": 48.0,
+"source": "Garmin Connect",
+"streak": 1
 }
 ]
